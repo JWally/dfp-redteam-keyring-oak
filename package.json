@@ -1,0 +1,10 @@
+{
+  "name": "dfp-redteam-keyring-oak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Keyring Oak (script-tag.js → o/lite.js → dp.keyring.example/fp-web) live-deployment red-team: read/tamper/mint proofs on spandex.example + fleet scan of woo-yoga/target-c/target-d; continuation of the OICU method (2026-12-01)",
+  "scripts": {},
+  "dependencies": {
+    "playwright": "^1.64.0"
+  }
+}

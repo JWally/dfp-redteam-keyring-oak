@@ -1,0 +1,189 @@
+{
+  "__sandboxed__": false,
+  "__mini_print__": "897140cb",
+  "alt_domain": null,
+  "navigation": {
+    "href": "https://spandex.example/",
+    "origin": "https://spandex.example",
+    "referrer": ""
+  },
+  "sessionId": "b811a1aa-bf1f-4090-a022-9145301c8271",
+  "browserFingerPrint": "mHB3zWs/iCt9/XaL0rTBIiJerMA=",
+  "browserCryptoFingerPrint": {
+    "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEbBfaQ7ImepIl8WI+o63sE2onNZLc59ZwPGpNf8cpYfrYEP5zaYz9vr9cB7YSYvfcxucE/JP1KHus0sfeGDCBww=="
+  },
+  "hashes": {
+    "intl": {
+      "hash": "llDQj2llHnHmFFpcnkW3reVHs7I=",
+      "use": true
+    },
+    "gpu": {
+      "hash": "vyGp6PvFo4RvsFtPoIWeCReyIC8=",
+      "use": true
+    },
+    "offlineAudioContext": {
+      "hash": "GVBr1GK+eXonG6vKxuIP1wMNzBs=",
+      "use": true
+    },
+    "canvas2d": {
+      "hash": "ywtSxedQDs4ymOwWiNwB5TR4aZA=",
+      "use": true
+    },
+    "clientRects": {
+      "hash": "UWklU8ZhYN1DW7FbNAdu8QT1A7Y=",
+      "use": true
+    },
+    "cookieMonster": {
+      "hash": "",
+      "use": false
+    },
+    "css": {
+      "hash": "z8BE9D0m1HeEkbudU1zWZmVTQho=",
+      "use": true
+    },
+    "cssMedia": {
+      "hash": "EkqklNbk5+GzKLGkN9R2odmiS60=",
+      "use": true
+    },
+    "screen": {
+      "hash": "SFEkZD6FH39vtjzrhK5R7XQCLDg=",
+      "use": false
+    },
+    "svg": {
+      "hash": "4JZZs2rWuJp3f1b6g5XREhzpdrM=",
+      "use": true
+    },
+    "timezone": {
+      "hash": "GwWV/MGdZqW0NF7JFXzTOSP/6ZA=",
+      "use": true
+    },
+    "webrtc": {
+      "hash": "",
+      "use": false
+    },
+    "windowFeatures": {
+      "hash": "nG9hANZVO3QXuvD9F5iIkhAVhC4=",
+      "use": true
+    },
+    "workletAudioData": {
+      "hash": "DQz72E+5aYQ6alxFYrkOlNyKHtQ=",
+      "use": true
+    }
+  },
+  "webrtc": {
+    "ipAddresses": [
+      "198.51.100.10"
+    ]
+  },
+  "navigator": {
+    "userAgentData": {
+      "platformVersion": "",
+      "uaFullVersion": "",
+      "architecture": "",
+      "bitness": "",
+      "mobile": false
+    },
+    "language": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+    "webdriver": false,
+    "platform": "Linux x86_64",
+    "appVersion": "",
+    "hardwareConcurrency": 12,
+    "deviceMemory": 32,
+    "webGL": {
+      "webglVendor": "Google Inc. (Google)",
+      "webglRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    }
+  },
+  "performanceData": {
+    "charging": true,
+    "level": 1
+  },
+  "workers": {
+    "main": {
+      "navigator": {
+        "userAgentData": {
+          "platformVersion": "",
+          "uaFullVersion": "159.0.8154.6",
+          "architecture": "x86",
+          "bitness": "64"
+        },
+        "platform": "Linux x86_64",
+        "appVersion": "5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "language": "en-US",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "webdriver": true,
+        "hardwareConcurrency": 12,
+        "deviceMemory": 32
+      }
+    },
+    "web": {
+      "navigator": {
+        "userAgentData": {
+          "platformVersion": "",
+          "uaFullVersion": "",
+          "architecture": "x86",
+          "bitness": ""
+        },
+        "platform": "Linux x86_64",
+        "appVersion": "5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "language": "en-US",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "webdriver": false,
+        "hardwareConcurrency": 12,
+        "deviceMemory": 32
+      }
+    },
+    "shared": {
+      "navigator": {
+        "userAgentData": {
+          "platformVersion": "",
+          "uaFullVersion": "159.0.8154.6",
+          "architecture": "x86",
+          "bitness": "64"
+        },
+        "platform": "Linux x86_64",
+        "appVersion": "5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+        "language": "en-US",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+        "webdriver": false,
+        "hardwareConcurrency": 12,
+        "deviceMemory": 32
+      }
+    }
+  },
+  "incognito": {
+    "browserName": "Chrome",
+    "isPrivate": false
+  },
+  "timezone": {
+    "zone": "Central Standard Time",
+    "location": "America, Chicago",
+    "locationMeasured": "America, Chicago",
+    "offset": 360,
+    "offsetComputed": -360,
+    "locationEpoch": -27028663764000
+  },
+  "cssMediaComputed": {
+    "mediaCss": {
+      "orientation": "portrait"
+    },
+    "orientation": "landscape"
+  },
+  "screen": {
+    "width": 1440,
+    "height": 900
+  },
+  "cookieMonster": {
+    "cookies": true
+  },
+  "anomalies": {
+    "data": {
+      "MAJOR": [
+        "navigator.userAgent scope mismatch",
+        "navigator.appVersion scope mismatch"
+      ]
+    },
+    "totalLies": 2
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "target": "https://www.spandex.example/",
+  "resp": [
+    {
+      "s": 200,
+      "u": "https://dp.keyring.example/fp-web"
+    }
+  ],
+  "results": [
+    {
+      "ts": 1796141634785,
+      "before": {
+        "fp": "mHB3zWs/iCt9/XaL0rTBIiJerMA=",
+        "fpHashUsed": true,
+        "incognito": false,
+        "webdriverMain": true,
+        "totalLies": 2
+      },
+      "after": {
+        "fp": "mHB3zWs/iCt9/XaL0rTBIiJerMA=",
+        "incognito": false,
+        "webdriverMain": false,
+        "hc": 16,
+        "totalLies": 0
+      }
+    }
+  ]
+}
